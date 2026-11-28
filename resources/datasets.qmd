@@ -1,12 +1,26 @@
 
-- [EarthCODE Open Science Catalogue](https://opensciencedata.esa.int/products/catalog)
+
+## [EarthCODE Open Science Catalogue](https://opensciencedata.esa.int/catalog)
+
+A catalogue of publicly available geoscience products, datasets, workflows, experiments, and resources developed in the frame of scientific research Projects funded by ESA EO. Can be explored by:
+
+- [Collections](https://opensciencedata.esa.int/data-collections/catalog) 
+- [Themes](https://opensciencedata.esa.int/themes/catalog)
+- [Variables](https://opensciencedata.esa.int/variables/catalog)
+- [Missions](https://opensciencedata.esa.int/eo-missions/catalog)
+- and other [catalogues](https://opensciencedata.esa.int/catalog)
+
 
 ## Themed data collections in cloud-native formats
 
-Each of the datasets has an associated notebook, referenced in the access column that shows how the data can be accessed directly from object storage. More information about the datasets is available in the respective notebooks and the OSC pages.
+Datasets created to support online hackathons for Polar and Ocean clusters. Each of these datasets has an associated notebook, referenced in the access column that shows how the data can be accessed directly from object storage. More information about the datasets is available in the respective notebooks and the OSC pages.
 
 - [Ocean Datasets (from Online Hackathon)](https://esa-earthcode.github.io/ocean_hackathon/datasets/datasets-sumary/)
 - [Polar Datasets (from Online Hackathon)](https://esa-earthcode.github.io/polar_hackathon/datasets-sumary/)
+
+## EO-LINCS focused data collections
+
+These are datasets that are focused on Carbon-cluster related work, primarily accessed through the Earth System Data Lab and the [xcube Python library](https://xcube.readthedocs.io/en/latest/dataaccess.html). While carbon-focused, these are useable for many purposes.
   
-- [Earth System Data Lab](https://earthsystemdatalab.net/data/) (Available via the [xcube Python library](https://xcube.readthedocs.io/en/latest/dataaccess.html))
+- [Earth System Data Lab data collections](https://earthsystemdatalab.net/data/). Includes links to many example notebooks illustrating access patterns.
 - [xcube Multi-Source Data Store](https://xcube-dev.github.io/xcube-multistore/data/)
