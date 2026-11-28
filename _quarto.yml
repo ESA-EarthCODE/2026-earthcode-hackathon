@@ -39,11 +39,7 @@ website:
             text: Carbon Hackathon
 
       - text: Datasets
-        menu:
-          - href: presentations/lectures.qmd
-            text: Lectures
-          - href: presentations/supplementary-materials.qmd
-            text: Supplementary Materials
+        href: resources/datasets.qmd
 
       - text: About
         menu:
