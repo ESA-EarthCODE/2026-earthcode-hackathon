@@ -1,8 +1,12 @@
 
 - [EarthCODE Open Science Catalogue](https://opensciencedata.esa.int/products/catalog)
+
+## Themed data collections in cloud-native formats
+
+Each of the datasets has an associated notebook, referenced in the access column that shows how the data can be accessed directly from object storage. More information about the datasets is available in the respective notebooks and the OSC pages.
+
 - [Ocean Datasets (from Online Hackathon)](https://esa-earthcode.github.io/ocean_hackathon/datasets/datasets-sumary/)
 - [Polar Datasets (from Online Hackathon)](https://esa-earthcode.github.io/polar_hackathon/datasets-sumary/)
-
   
 - [Earth System Data Lab](https://earthsystemdatalab.net/data/) (Available via the [xcube Python library](https://xcube.readthedocs.io/en/latest/dataaccess.html))
 - [xcube Multi-Source Data Store](https://xcube-dev.github.io/xcube-multistore/data/)
