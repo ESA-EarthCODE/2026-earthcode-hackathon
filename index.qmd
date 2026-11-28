@@ -2,7 +2,7 @@
 title: "EarthCODE Hackathon 2026"
 css: styles/index.css
 ---
-
+ 
 ::: {.time-place}
 ### {{< fa calendar >}} November 30 - December 4, 2026
 

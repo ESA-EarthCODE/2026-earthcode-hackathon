@@ -16,29 +16,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: logistics.qmd
-        text: Logistics
       - href: schedule.qmd
         text: Schedule
-
-      - text: About
-        menu:
-          - href: registration.qmd
-            text: Registration
-          - href: about/team.qmd
-            text: Team
-          - href: about/roles.qmd
-            text: Hackathon Roles
-          - text: "---"
-          - text: Guides
-          - href: about/projects-overview.qmd
-            text: Projects Overview
-          - href: about/helper-guide.qmd
-            text: Project Mentor and Helper Guide
-          - href: about/instructor-guide.qmd
-            text: Tutorial Instructor Guide
-          - href: about/facilitator-guide.qmd
-            text: Facilitator Guide
 
       - text: Resources
         menu:
@@ -47,17 +26,11 @@ website:
           - href: resources/jupyterhubs.qmd
             text: JupyterHubs
           - href: resources/getting-help.qmd
+            text: Projects Overview
+          - href: about/helper-guide.qmd
             text: Getting Help
-
-      - text: Presentations
-        menu:
-          - href: presentations/lectures.qmd
-            text: Lectures
-          - href: presentations/supplementary-materials.qmd
-            text: Supplementary Materials
-
-      - text: Tutorials
-        menu:
+          - text: "---"
+          - text: Online Hackathons (ESA Clusters)            
           - href: https://esa-earthcode.github.io/polar_hackathon/
             text: Polar Hackathon
           - href: https://esa-earthcode.github.io/ocean_hackathon/
@@ -65,8 +38,31 @@ website:
           - href: https://esa-earthcode.github.io/carbon_hackathon/
             text: Carbon Hackathon
 
-      - href: faq.qmd
-        text: FAQ
+      - text: Datasets
+        href: resources/datasets.qmd
+
+      - text: About
+        menu:
+          - href: about/team.qmd
+            text: Team
+          - href: about/roles.qmd
+            text: Hackathon Roles
+          - text: "---"
+          - text: Guides
+          - href: about/projects-overview.qmd
+            text: Project Mentor and Helper Guide
+          - href: about/instructor-guide.qmd
+            text: Tutorial Instructor Guide
+          - href: about/facilitator-guide.qmd
+            text: Facilitator Guide
+
+      - text: Logistics
+        menu:
+          - href: logistics.qmd
+            text: Logistics
+          - href: registration.qmd
+            text: Registration            
+
 
 format:
   html:
