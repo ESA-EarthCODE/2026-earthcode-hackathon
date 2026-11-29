@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-17c757b14ea6910d097b621182c7298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a04e41636fbc085ac33115470c4a9d36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -320,9 +320,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="accessing-the-jupyterhubs" class="level2">
 <h2 class="anchored" data-anchor-id="accessing-the-jupyterhubs">Accessing the JupyterHubs</h2>
 <p>You will log in to the JupyterHubs using your GitHub account. Click the “GitHub” login button.</p>
-<p><img src="img/eox-github-login.png" class="img-fluid"></p>
+<p><img src="img/eox-github-login.png" class="img-fluid" style="width:50.0%"></p>
 <p>If you’re not currently logged in to GitHub, you will be prompted to do so. You will then need to authorize the JupyterHub application to access your GitHub account.</p>
-<p><img src="img/eox-auth-github.png" class="img-fluid"></p>
+<p><img src="img/eox-auth-github.png" class="img-fluid" style="width:50.0%"></p>
 <p>Accept the EOx Terms and Conditions.</p>
 <p><img src="img/eox-t-and-c.png" class="img-fluid"> You will see a screen telling you your access is awaiting approval.</p>
 <p><img src="img/eox-awaiting-approval.png" class="img-fluid"></p>
@@ -337,7 +337,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Resource Allocation</strong> — Pick the smallest allocation that does the job; the compute is shared and donated (see below for more <a href="#tips-for-managing-server-resources">tips on resource management</a>).</li>
 </ul>
 <p>You make this choice on every startup, so you can come back and pick something different later.</p>
-<p><img src="img/EOx-choose-image-resources.png" class="img-fluid"></p>
+<p><img src="img/EOx-choose-image-resources.png" class="img-fluid" style="width:80.0%"></p>
 <p>Then click <strong>Start</strong>. You will see a progress bar and an event log while your server spins up.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -383,7 +383,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="using-the-git-graphical-interface" class="level3">
 <h3 class="anchored" data-anchor-id="using-the-git-graphical-interface">Using the Git graphical interface</h3>
 <p>You can also clone a repository using the Git graphical interface in JupyterLab. Click the “clone” button in the top of the file browser, and enter the repository url.</p>
-<p><img src="img/git-clone-gui.png" class="img-fluid"></p>
+<p><img src="img/git-clone-gui.png" class="img-fluid" style="width:70.0%"></p>
 <p>To be able to push changes back to the repository, you will need to configure your Git credentials and have the necessary permissions for the repository. See the <a href="../resources/git-github.html#step-3.-tracking-changes">Git and GitHub tutorial</a> page for instructions on setting up your Git credentials.</p>
 </section>
 <section id="manually-uploading-files-from-your-local-machine" class="level3">
@@ -403,7 +403,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>When you start your server, you choose a server size (for example, “~4 GB RAM, ~0.5 CPUs”). Choosing a server that is larger than you need wastes compute resources and reduces availability for others.</p>
 <ul>
 <li><strong>Start small.</strong> The smallest server is enough for a lot of work, including writing code, and exploring data. If you run out of memory, choose a larger instance - you will need to shut down your server (File &gt; Hub Control Panel &gt; Stop My Server) and launch a new one by choosing an option with more resources in the dropdown menu.</li>
-<li><strong>Watch your memory use.</strong> The memory indicator at the bottom of JupyterLab shows how much memory you are using. If you are consistently using under half of your server’s memory, try choosing a smaller size. <img src="img/jupyterlab-memory.png" class="img-fluid" alt="JupyterLab memory usage indicator showing 287 MB of 2 GB used."></li>
+<li><strong>Watch your memory use.</strong> The memory indicator at the bottom of JupyterLab shows how much memory you are using. If you are consistently using under half of your server’s memory, try choosing a smaller size. <img src="img/jupyterlab-memory.png" class="img-fluid" style="width:80.0%" alt="JupyterLab memory usage indicator showing 287 MB of 2 GB used."></li>
 <li>If your session restarts or crashes unexpectedly while loading or processing data, you have probably run out of memory. Try the next size up.</li>
 <li><strong>Use large servers only when you need them.</strong> If you have a short, memory intensive task, start a large server for that task, then shut it down and go back to a smaller one for the rest of your work.</li>
 <li><strong>Shut down your server when you are done.</strong> Use <strong>File &gt; Hub Control Panel &gt; Stop My Server</strong> rather than just closing your browser tab. Servers are shut down automatically after a period of inactivity, but stopping them yourself is a good idea.</li>
@@ -415,9 +415,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>When you are finished working for the day or for an extended period of time, please shutdown your JupyterHub session</strong>, to reduce the load on our cloud infrastructure and overall costs.</p>
 <p><strong>To shutdown your server:</strong></p>
 <p>If you are <strong>using JupyterLab</strong>, you access the control via <code>File &gt; Hub Control Panel</code> menu item:</p>
-<p><img src="img/eox-hub-control-panel.png" class="img-fluid"></p>
+<p><img src="img/eox-hub-control-panel.png" class="img-fluid" style="width:70.0%"></p>
 <p>Then click <strong>Stop My Server</strong> in your hub control panel (which you can also reach directly at <a href="https://jupyterhub.hub-cf.eox.at/hub/home" class="uri">https://jupyterhub.hub-cf.eox.at/hub/home</a>):</p>
-<p><img src="img/eox-stop-server.png" class="img-fluid"></p>
+<p><img src="img/eox-stop-server.png" class="img-fluid" style="width:60.0%"></p>
 <p>Note that the menu item <code>File &gt; Log Out</code> doesn’t actually shut down the server, so please follow these steps instead.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">

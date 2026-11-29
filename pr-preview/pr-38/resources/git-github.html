@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-17c757b14ea6910d097b621182c7298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a04e41636fbc085ac33115470c4a9d36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -304,7 +304,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>First, click the “Fork” button in the top right corner:</p>
 <p><img src="img/git-fork-1.png" class="img-fluid"></p>
 <p>You can keep the name, and make sure it is being added to your own personal GitHub account:</p>
-<p><img src="img/git-fork-2.png" class="img-fluid"></p>
+<p><img src="img/git-fork-2.png" class="img-fluid" style="width:70.0%"></p>
 </section>
 <section id="step-2.-clone-the-git-tutorial-github-repository" class="level2">
 <h2 class="anchored" data-anchor-id="step-2.-clone-the-git-tutorial-github-repository">Step 2. Clone the Git Tutorial GitHub repository</h2>
@@ -314,7 +314,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Now, go to JupyterHub and click on the git extension in the left panel and then click the blue button “Clone a Repository”.</p>
 <p>Then, paste the repository link of the forked repository that you copied from your github account into the “Clone a repo” pop up window. Then click the blue “CLONE” button. It will take a few moments to clone the repository into your Hub.</p>
 <p>Your link should look like <code>https://github.com/YOUR-USERNAME/eh26-git-tutorial.git</code>. For example, the link is <code>https://github.com/ateucher/eh26-git-tutorial.git</code>. Note that it includes your github username in the repo link.</p>
-<p><img src="img/git-clone-gui.png" class="img-fluid"></p>
+<p><img src="img/git-clone-gui.png" class="img-fluid" style="width:70.0%"></p>
 <p>Alternatively, you can use the terminal (command line). Navigate to the “File” menu, choose “New” and then “Terminal” or click on the “terminal” button in the JupyterLab Launcher:</p>
 <p><img src="img/terminal-button.png" class="img-fluid"></p>
 <p>This will open a new terminal tab in your JupyterLab interface:</p>
@@ -372,7 +372,7 @@ Note
 <p>Each commit you make is tagged with your email address and stored in the project’s git history. This means that the history of changes to your files is recorded, and you can look back to see who made what changes, and when.</p>
 </div>
 </div>
-<p><img src="img/jupyterhub-newfile-commit.png" class="img-fluid"></p>
+<p><img src="img/jupyterhub-newfile-commit.png" class="img-fluid" style="width:75.0%"></p>
 </section>
 <section id="step-3.5.-transmit-committed-changes-to-your-github-git-push" class="level3">
 <h3 class="anchored" data-anchor-id="step-3.5.-transmit-committed-changes-to-your-github-git-push">Step 3.5. Transmit committed changes to your github (<code>git push</code>)</h3>
@@ -388,7 +388,7 @@ Note
 <section id="step-3.6.-setup-your-personal-access-token-pat" class="level3">
 <h3 class="anchored" data-anchor-id="step-3.6.-setup-your-personal-access-token-pat">Step 3.6. Setup your Personal Access Token (PAT)</h3>
 <p>When you see the following screenshot, Git is asking for you to input your credentials. (Note: you see this screenshot when you have committed work to push to GitHub.com, as detailed above).</p>
-<p><img src="img/jupyterhub-git-push-credentials-prompt.png" class="img-fluid"></p>
+<p><img src="img/jupyterhub-git-push-credentials-prompt.png" class="img-fluid" style="width:40.0%"></p>
 <p>The git extension in the Hub is prompting you to enter your github.com credentials. Enter your github.com username and a Personal Access Token (PAT); <strong>DO NOT</strong> use your password.</p>
 <p>To create a PAT, visit <strong><a href="https://github.com/settings/tokens/new" class="uri">https://github.com/settings/tokens/new</a></strong> (click your profile picture &gt; Settings &gt; Developer Settings &gt; Personal Access Tokens &gt; Generate New Token &gt; Generate New Token (Classic)).</p>
 <p><img src="img/github-new-classic-token.png" class="img-fluid"></p>
@@ -410,7 +410,7 @@ Important
 </div>
 </div>
 <p>Once you generate the token, copy it and paste in the Hub window that prompted you to enter the “Personal Access Token”.</p>
-<p><img src="img/paste-token-hub.png" class="img-fluid"></p>
+<p><img src="img/paste-token-hub.png" class="img-fluid" style="width:40.0%"></p>
 <p>Git will show a message at the bottom right telling that the changes were “Successfully pushed”. Also, you will see that the “cloud icon with an up arrow” no longer has an orange dot, indicating that there are no more committed changes to push to the remote (github.com).</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -460,7 +460,7 @@ Note
 <h4 class="anchored" data-anchor-id="using-the-contributor_folders">Using the <code>contributor_folders</code></h4>
 <p>If you’re not comfortable with git branches, we suggest using the <code>contributor_folders</code> and have one folder per team member to avoid merge conflicts. Each person works in their own folder and pushes directly to the main repo. If you are working outside of your folder, make sure you communicate with your team to ensure you’re not working on the same files at the same time.</p>
 <p>One important thing to remember is to use <code>git pull</code> (or click the little cloud button with a downward-facing arrow) often. You should do this each time you sit down to work, and definitely before each time you push. This ensures that you have pulled locally any work that the rest of your team has pushed.</p>
-<p><img src="img/git-pull-jupyterhub-button.png" class="img-fluid"></p>
+<p><img src="img/git-pull-jupyterhub-button.png" class="img-fluid" style="width:45.0%"></p>
 
 
 </section>
