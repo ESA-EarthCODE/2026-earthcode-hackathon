@@ -35,11 +35,11 @@ Together, these tools support workflows that begin with collection discovery, re
 
 You will log in to the JupyterHubs using your GitHub account. Click the "GitHub" login button. 
 
-![](img/eox-github-login.png)
+![](img/eox-github-login.png){width="50%"}
 
 If you're not currently logged in to GitHub, you will be prompted to do so. You will then need to authorize the JupyterHub application to access your GitHub account. 
 
-![](img/eox-auth-github.png)
+![](img/eox-auth-github.png){width="50%"}
 
 Accept the EOx Terms and Conditions.
 
@@ -61,7 +61,7 @@ Once you are approved, you can log in to the platform and you will see various l
 
 You make this choice on every startup, so you can come back and pick something different later.
 
-![](img/EOx-choose-image-resources.png)
+![](img/EOx-choose-image-resources.png){width="80%"}
 
 Then click **Start**. You will see a progress bar and an event log while your server spins up. 
 
@@ -123,7 +123,7 @@ The new directory will also show up in the file browser panel on the left side o
 
 You can also clone a repository using the Git graphical interface in JupyterLab. Click the "clone" button in the top of the file browser, and enter the repository url.
 
-![](img/git-clone-gui.png)
+![](img/git-clone-gui.png){width="70%"}
 
 To be able to push changes back to the repository, you will need to configure your Git credentials and have the necessary permissions for the repository. See the [Git and GitHub tutorial](git-github.qmd#step-3.-tracking-changes) page for instructions on setting up your Git credentials.
 
@@ -148,7 +148,7 @@ Choosing a server that is larger than you need wastes compute resources and redu
   If you run out of memory, choose a larger instance - you will need to shut down your server (File > Hub Control Panel > Stop My Server) and launch a new one by choosing an option with more resources in the dropdown menu.
 - **Watch your memory use.** The memory indicator at the bottom of JupyterLab shows how much memory you are using.
   If you are consistently using under half of your server's memory, try choosing a smaller size.
-  ![](img/jupyterlab-memory.png){fig-alt="JupyterLab memory usage indicator showing 287 MB of 2 GB used."}
+  ![](img/jupyterlab-memory.png){width="80%" fig-alt="JupyterLab memory usage indicator showing 287 MB of 2 GB used."}
 - If your session restarts or crashes unexpectedly while loading or processing data, you have probably run out of memory.
   Try the next size up.
 - **Use large servers only when you need them.** If you have a short, memory intensive task, start a large server for that task, then shut it down and go back to a smaller one for the rest of your work.
@@ -165,11 +165,11 @@ Choosing a server that is larger than you need wastes compute resources and redu
 
 If you are **using JupyterLab**, you access the control via `File > Hub Control Panel` menu item:
 
-![](img/eox-hub-control-panel.png)
+![](img/eox-hub-control-panel.png){width="70%"}
 
 Then click **Stop My Server** in your hub control panel (which you can also reach directly at <https://jupyterhub.hub-cf.eox.at/hub/home>):
 
-![](img/eox-stop-server.png)
+![](img/eox-stop-server.png){width="60%"}
 
 Note that the menu item `File > Log Out` doesn't actually shut down the server, so please follow these steps instead.
 

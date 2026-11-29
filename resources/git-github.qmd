@@ -34,7 +34,7 @@ First, click the "Fork" button in the top right corner:
 
 You can keep the name, and make sure it is being added to your own personal GitHub account:
 
-![](img/git-fork-2.png)
+![](img/git-fork-2.png){width="70%"}
 
 ## Step 2. Clone the Git Tutorial GitHub repository
 
@@ -55,7 +55,7 @@ Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial.g
 For example, the link is `https://github.com/ateucher/eh26-git-tutorial.git`.
 Note that it includes your github username in the repo link.
 
-![](img/git-clone-gui.png)
+![](img/git-clone-gui.png){width="70%"}
 
 Alternatively, you can use the terminal (command line).
 Navigate to the "File" menu, choose "New" and then "Terminal" or click on the "terminal" button in the JupyterLab Launcher:
@@ -125,7 +125,7 @@ Each commit you make is tagged with your email address and stored in the project
 This means that the history of changes to your files is recorded, and you can look back to see who made what changes, and when.
 :::
 
-![](img/jupyterhub-newfile-commit.png)
+![](img/jupyterhub-newfile-commit.png){width="75%"}
 
 ### Step 3.5. Transmit committed changes to your github (`git push`)
 
@@ -155,7 +155,7 @@ You will need to set this up with your Personal Access Token (PAT), explained ne
 When you see the following screenshot, Git is asking for you to input your credentials.
 (Note: you see this screenshot when you have committed work to push to GitHub.com, as detailed above).
 
-![](img/jupyterhub-git-push-credentials-prompt.png)
+![](img/jupyterhub-git-push-credentials-prompt.png){width="40%"}
 
 The git extension in the Hub is prompting you to enter your github.com credentials.
 Enter your github.com username and a Personal Access Token (PAT); **DO NOT** use your password.
@@ -180,7 +180,7 @@ If you do not copy your token at this stage, you will need to generate a new tok
 
 Once you generate the token, copy it and paste in the Hub window that prompted you to enter the "Personal Access Token".
 
-![](img/paste-token-hub.png)
+![](img/paste-token-hub.png){width="40%"}
 
 Git will show a message at the bottom right telling that the changes were "Successfully pushed".
 Also, you will see that the "cloud icon with an up arrow" no longer has an orange dot, indicating that there are no more committed changes to push to the remote (github.com).
@@ -236,4 +236,4 @@ One important thing to remember is to use `git pull` (or click the little cloud 
 You should do this each time you sit down to work, and definitely before each time you push.
 This ensures that you have pulled locally any work that the rest of your team has pushed.
 
-![](img/git-pull-jupyterhub-button.png)
+![](img/git-pull-jupyterhub-button.png){width="45%"}
