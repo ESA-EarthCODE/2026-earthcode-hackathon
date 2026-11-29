@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a04e41636fbc085ac33115470c4a9d36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-17c757b14ea6910d097b621182c7298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -247,13 +247,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#step-0.-log-in-to-the-jupyterhub" id="toc-step-0.-log-in-to-the-jupyterhub" class="nav-link active" data-scroll-target="#step-0.-log-in-to-the-jupyterhub">Step 0. Log in to the JupyterHub</a></li>
   <li><a href="#step-1.-fork-the-git-tutorial-github-repository" id="toc-step-1.-fork-the-git-tutorial-github-repository" class="nav-link" data-scroll-target="#step-1.-fork-the-git-tutorial-github-repository">Step 1. Fork the Git Tutorial GitHub repository</a></li>
-  <li><a href="#step-2.-clone-the-hackathon-tutorials-github-repository" id="toc-step-2.-clone-the-hackathon-tutorials-github-repository" class="nav-link" data-scroll-target="#step-2.-clone-the-hackathon-tutorials-github-repository">Step 2. Clone the Hackathon Tutorials GitHub repository</a></li>
+  <li><a href="#step-2.-clone-the-git-tutorial-github-repository" id="toc-step-2.-clone-the-git-tutorial-github-repository" class="nav-link" data-scroll-target="#step-2.-clone-the-git-tutorial-github-repository">Step 2. Clone the Git Tutorial GitHub repository</a></li>
   <li><a href="#step-3.-tracking-changes" id="toc-step-3.-tracking-changes" class="nav-link" data-scroll-target="#step-3.-tracking-changes">Step 3. Tracking changes</a>
   <ul class="collapse">
   <li><a href="#step-3.1.-create-a-new-file" id="toc-step-3.1.-create-a-new-file" class="nav-link" data-scroll-target="#step-3.1.-create-a-new-file">Step 3.1. Create a new file</a></li>
   <li><a href="#step-3.2.-configure-git-git-config" id="toc-step-3.2.-configure-git-git-config" class="nav-link" data-scroll-target="#step-3.2.-configure-git-git-config">Step 3.2. Configure Git (<code>git config</code>)</a></li>
   <li><a href="#step-3.3.-track-the-changes-to-the-new-file-git-add" id="toc-step-3.3.-track-the-changes-to-the-new-file-git-add" class="nav-link" data-scroll-target="#step-3.3.-track-the-changes-to-the-new-file-git-add">Step 3.3. Track the changes to the new file (<code>git add</code>)</a></li>
   <li><a href="#step-3.4.-commit-the-changes-to-the-new-file-git-commit" id="toc-step-3.4.-commit-the-changes-to-the-new-file-git-commit" class="nav-link" data-scroll-target="#step-3.4.-commit-the-changes-to-the-new-file-git-commit">Step 3.4. Commit the changes to the new file (<code>git commit</code>)</a></li>
+  <li><a href="#step-3.5.-transmit-committed-changes-to-your-github-git-push" id="toc-step-3.5.-transmit-committed-changes-to-your-github-git-push" class="nav-link" data-scroll-target="#step-3.5.-transmit-committed-changes-to-your-github-git-push">Step 3.5. Transmit committed changes to your github (<code>git push</code>)</a></li>
+  <li><a href="#step-3.6.-setup-your-personal-access-token-pat" id="toc-step-3.6.-setup-your-personal-access-token-pat" class="nav-link" data-scroll-target="#step-3.6.-setup-your-personal-access-token-pat">Step 3.6. Setup your Personal Access Token (PAT)</a></li>
+  </ul></li>
+  <li><a href="#collaborating-on-projects" id="toc-collaborating-on-projects" class="nav-link" data-scroll-target="#collaborating-on-projects">Collaborating on Projects</a>
+  <ul class="collapse">
+  <li><a href="#using-the-template" id="toc-using-the-template" class="nav-link" data-scroll-target="#using-the-template">Using the template</a></li>
+  <li><a href="#folder-structure" id="toc-folder-structure" class="nav-link" data-scroll-target="#folder-structure">Folder Structure</a></li>
+  <li><a href="#collaboration-patterns" id="toc-collaboration-patterns" class="nav-link" data-scroll-target="#collaboration-patterns">Collaboration patterns</a></li>
   </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/esa-earthcode/2026-earthcode-hackathon/edit/main/resources/git-github.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/esa-earthcode/2026-earthcode-hackathon/blob/main/resources/git-github.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/esa-earthcode/2026-earthcode-hackathon/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -280,29 +288,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>CODE Hackathon](https://github.com/esa-earthcode-hackathon) GitHub organization with your GitHub username. This will give you access to the repositories relevant to the hackathon, and allow you to create a repository for your project in which you can collaborate with your team.</p>
-<p>Your GitHub username is also what you will use to <a href="https://esa-earthcode.github.io/2026-earthcode-hackathon/resources/jupyterhubs.html#accessing-the-jupyterhubs">log in to the JupyterHubs</a> during the hackathon.</p>
+<p><em>This tutorial is modified from the <a href="https://nasa-openscapes.github.io/2021-Cloud-Hackathon/tutorials/00_Setup.html">2021 NASA-Openscapes Cloud Hackathon</a></em></p>
+<p><a href="https://git-scm.com/">Git</a> is a popular version control system that is the foundation of most open source software development. You are not required to be a Git pro in advance of this event, but come prepared to learn about it and practice! <a href="https://github.com">GitHub</a> is a hosting service for Git repositories, enabling us to share code across teams in a web environment.</p>
+<p>We will use Git and GitHub for collaborative work. Be sure to arrive at the Hackathon with your own <a href="https://github.com">GitHub</a> account.</p>
+<p>You will be added to the <a href="https://github.com/esa-earthcode-hackathon">ESA EarthCODE Hackathon</a> GitHub organization with your GitHub username. This will give you access to the repositories relevant to the hackathon, and allow you to create a repository for your project in which you can collaborate with your team.</p>
+<p>Your GitHub username is also what you will use to <a href="../resources/jupyterhubs.html#accessing-the-jupyterhubs">log in to the JupyterHubs</a> during the hackathon.</p>
 <section id="step-0.-log-in-to-the-jupyterhub" class="level2">
 <h2 class="anchored" data-anchor-id="step-0.-log-in-to-the-jupyterhub">Step 0. Log in to the JupyterHub</h2>
-<p>Follow the instructions in the <a href="https://esa-earthcode.github.io/2026-earthcode-hackathon/resources/jupyterhubs.html#accessing-the-jupyterhubs">JupyterHub Resources</a> to log in to the JupyterHub using your GitHub username.</p>
+<p>Follow the instructions in the <a href="../resources/jupyterhubs.html#accessing-the-jupyterhubs">JupyterHub Resources</a> to log in to the JupyterHub using your GitHub username.</p>
 </section>
 <section id="step-1.-fork-the-git-tutorial-github-repository" class="level2">
 <h2 class="anchored" data-anchor-id="step-1.-fork-the-git-tutorial-github-repository">Step 1. Fork the Git Tutorial GitHub repository</h2>
-<p>“How do I get the tutorial repository into the Hub?”. There are 2 steps. The first is from GitHub.com to <em>fork</em> the tutorial repository so that there is a connected copy in <em>your user account</em> that you can edit and push changes that won’t affect the esa-earthcode-hackathon copy.</p>
+<p>“How do I get the tutorial repository into the Hub?” There are 2 steps. The first is from GitHub.com to <em>fork</em> the tutorial repository so that there is a connected copy in <em>your user account</em> that you can edit and push changes that won’t affect the esa-earthcode-hackathon copy.</p>
 <p>Go to <a href="https://github.com/esa-earthcode-hackathon/eh26-git-tutorial" class="uri">https://github.com/esa-earthcode-hackathon/eh26-git-tutorial</a> and fork the repository.</p>
 <p>First, click the “Fork” button in the top right corner:</p>
 <p><img src="img/git-fork-1.png" class="img-fluid"></p>
 <p>You can keep the name, and make sure it is being added to your own personal GitHub account:</p>
 <p><img src="img/git-fork-2.png" class="img-fluid"></p>
 </section>
-<section id="step-2.-clone-the-hackathon-tutorials-github-repository" class="level2">
-<h2 class="anchored" data-anchor-id="step-2.-clone-the-hackathon-tutorials-github-repository">Step 2. Clone the Hackathon Tutorials GitHub repository</h2>
+<section id="step-2.-clone-the-git-tutorial-github-repository" class="level2">
+<h2 class="anchored" data-anchor-id="step-2.-clone-the-git-tutorial-github-repository">Step 2. Clone the Git Tutorial GitHub repository</h2>
 <p>Now we’ll <em>clone</em> the GitHub repository into our home directory in the JupyterHub, using a git extension. Go to your github account, and navigate to the repository that you just created by forking from the esa-earthcode-hackathon repository.</p>
 <p>Click to copy the url for cloning the repository.</p>
 <p><img src="img/github-clone.png" class="img-fluid"></p>
 <p>Now, go to JupyterHub and click on the git extension in the left panel and then click the blue button “Clone a Repository”.</p>
 <p>Then, paste the repository link of the forked repository that you copied from your github account into the “Clone a repo” pop up window. Then click the blue “CLONE” button. It will take a few moments to clone the repository into your Hub.</p>
-<p>Your link should look like <code>https://github.com/YOUR-USERNAME/eh26-git-tutorial</code>. For example, the link is <code>https://github.com/ateucher/eh26-git-tutorial</code>. Note that it includes your github username in the repo link.</p>
+<p>Your link should look like <code>https://github.com/YOUR-USERNAME/eh26-git-tutorial.git</code>. For example, the link is <code>https://github.com/ateucher/eh26-git-tutorial.git</code>. Note that it includes your github username in the repo link.</p>
 <p><img src="img/git-clone-gui.png" class="img-fluid"></p>
 <p>Alternatively, you can use the terminal (command line). Navigate to the “File” menu, choose “New” and then “Terminal” or click on the “terminal” button in the JupyterLab Launcher:</p>
 <p><img src="img/terminal-button.png" class="img-fluid"></p>
@@ -310,14 +321,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="img/terminal-tab.png" class="img-fluid"></p>
 <p>In the terminal type:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/YOUR_USERNAME/eh26-git-tutorial.git</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Once the repository is cloned, you will see a new directory in the “File Browser” panel on the left named “eh26-git-tutorial”. In this directory, you have all hackathon material including the tutorials and this book to follow along during other Tutorials. You are all set.</p>
+<p>Once the repository is cloned, you will see a new directory in the “File Browser” panel on the left named “eh26-git-tutorial”. You are all set.</p>
 </section>
 <section id="step-3.-tracking-changes" class="level2">
 <h2 class="anchored" data-anchor-id="step-3.-tracking-changes">Step 3. Tracking changes</h2>
 <p>Now that you have forked and cloned the repository in your Hub, you can make changes (edit, add, and/or delete content) and track these files using git. In this step, we will provide an overview of how to use git using the graphical interface (the JupyterLab git extension).</p>
 <section id="step-3.1.-create-a-new-file" class="level3">
 <h3 class="anchored" data-anchor-id="step-3.1.-create-a-new-file">Step 3.1. Create a new file</h3>
-<p>Let’s create a new file: In the left panel on your Hub, click on the “directory” icon and then double click on “eh26-git-tutorial” directory. Then, create a new file using the text editor in your 2i2c JupyterHub (<code>File &gt;&gt; New &gt;&gt; Text File</code>). Add some text to this file, for example: <code>A test file</code>. Save this file and rename it to <code>test.txt</code>.</p>
+<p>Let’s create a new file: In the left panel on your Hub, click on the “directory” icon and then double click on “eh26-git-tutorial” directory. Then, create a new file using the text editor in your JupyterHub (<code>File &gt;&gt; New &gt;&gt; Text File</code>). Add some text to this file, for example: <code>A test file</code>. Save this file and rename it to <code>test.txt</code>.</p>
 <p><img src="img/jupyterhub-newfile-untracked.png" class="img-fluid"></p>
 </section>
 <section id="step-3.2.-configure-git-git-config" class="level3">
@@ -332,7 +343,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="img/jupyterhub-newfile-add.png" class="img-fluid"></p>
 </section>
 <section id="step-3.4.-commit-the-changes-to-the-new-file-git-commit" class="level3">
-<h3 class="anchored">Step 3.4. Commit the changes to the new file (<code>git commit</code>)</h3>
+<h3 class="anchored" data-anchor-id="step-3.4.-commit-the-changes-to-the-new-file-git-commit">Step 3.4. Commit the changes to the new file (<code>git commit</code>)</h3>
 <p>Now, you will see that the file is <strong>Staged</strong>, which means that <code>git</code> is ready to take a snapshot of this file (and the repository) with the changes that you made. This snapshot is called a <code>commit</code>. To commit the changes, add a note (called a <em>commit message</em>) by typing in the text box that says “Summary”.</p>
 <p>Now, click the blue “COMMIT” button to commit this change.</p>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -346,6 +357,8 @@ Note
 </div>
 <div class="callout-body-container callout-body">
 <p>A short message indicating the type of change to this file is a good practice. Optionally, a longer description may be added to the “Description” field.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -360,6 +373,7 @@ Note
 </div>
 </div>
 <p><img src="img/jupyterhub-newfile-commit.png" class="img-fluid"></p>
+</section>
 <section id="step-3.5.-transmit-committed-changes-to-your-github-git-push" class="level3">
 <h3 class="anchored" data-anchor-id="step-3.5.-transmit-committed-changes-to-your-github-git-push">Step 3.5. Transmit committed changes to your github (<code>git push</code>)</h3>
 <p>At this stage, you have committed the changes to your git repository on your Hub. However, these changes are still on your Hub and need to be transmitted to your repository on github (so that both the <code>local</code> copy on the JupyterHub and the <code>remote</code> copy on github are in sync).</p>
@@ -382,16 +396,37 @@ Note
 <p>Choose “repo” under <strong>Select scopes</strong> - this will give permission for this token to allow pushing content to your repos.</p>
 <p><img src="img/github-token-scopes.png" class="img-fluid"></p>
 <p>Click “Generate Token” and copy the token to your clipboard. If you use a password manager it’s a good idea to save it there.</p>
-<blockquote class="blockquote">
-<p>[!IMPORTANT] If you do not copy your token at this stage, you will need to generate a new token.</p>
-</blockquote>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you do not copy your token at this stage, you will need to generate a new token.</p>
+</div>
+</div>
 <p>Once you generate the token, copy it and paste in the Hub window that prompted you to enter the “Personal Access Token”.</p>
 <p><img src="img/paste-token-hub.png" class="img-fluid"></p>
 <p>Git will show a message at the bottom right telling that the changes were “Successfully pushed”. Also, you will see that the “cloud icon with an up arrow” no longer has an orange dot, indicating that there are no more committed changes to push to the remote (github.com).</p>
-<blockquote class="blockquote">
-<p>Note: You have configured git extension to store your credentials. You will not be prompted for your login/token again!</p>
-</blockquote>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You have configured git extension to store your credentials. You will not be prompted for your login/token again!</p>
+</div>
+</div>
 <p>That’s all. You can use the same workflow (<code>add &gt; commit &gt; push</code>) for any other new or modified files!</p>
+</section>
 </section>
 <section id="collaborating-on-projects" class="level2">
 <h2 class="anchored" data-anchor-id="collaborating-on-projects">Collaborating on Projects</h2>
@@ -429,10 +464,6 @@ Note
 
 
 </section>
-</section>
-</section>
-</div>
-</div>
 </section>
 </section>
 
