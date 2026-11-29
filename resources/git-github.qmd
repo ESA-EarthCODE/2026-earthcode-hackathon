@@ -2,18 +2,27 @@
 title: "Git and GitHub"
 ---
 
-CODE Hackathon](https://github.com/esa-earthcode-hackathon) GitHub organization with your GitHub username.
+*This tutorial is modified from the [2021 NASA-Openscapes Cloud Hackathon](https://nasa-openscapes.github.io/2021-Cloud-Hackathon/tutorials/00_Setup.html)*
+
+[Git](https://git-scm.com/) is a popular version control system that is the foundation of most open source software development.
+You are not required to be a Git pro in advance of this event, but come prepared to learn about it and practice!
+[GitHub](https://github.com) is a hosting service for Git repositories, enabling us to share code across teams in a web environment.
+
+We will use Git and GitHub for collaborative work.
+Be sure to arrive at the Hackathon with your own [GitHub](https://github.com) account.
+
+You will be added to the [ESA EarthCODE Hackathon](https://github.com/esa-earthcode-hackathon) GitHub organization with your GitHub username.
 This will give you access to the repositories relevant to the hackathon, and allow you to create a repository for your project in which you can collaborate with your team.
 
-Your GitHub username is also what you will use to [log in to the JupyterHubs](https://esa-earthcode.github.io/2026-earthcode-hackathon/resources/jupyterhubs.html#accessing-the-jupyterhubs) during the hackathon.
+Your GitHub username is also what you will use to [log in to the JupyterHubs](jupyterhubs.qmd#accessing-the-jupyterhubs) during the hackathon.
 
 ## Step 0. Log in to the JupyterHub
 
-Follow the instructions in the [JupyterHub Resources](https://esa-earthcode.github.io/2026-earthcode-hackathon/resources/jupyterhubs.html#accessing-the-jupyterhubs) to log in to the JupyterHub using your GitHub username.
+Follow the instructions in the [JupyterHub Resources](jupyterhubs.qmd#accessing-the-jupyterhubs) to log in to the JupyterHub using your GitHub username.
 
 ## Step 1. Fork the Git Tutorial GitHub repository
 
-"How do I get the tutorial repository into the Hub?".
+"How do I get the tutorial repository into the Hub?"
 There are 2 steps.
 The first is from GitHub.com to *fork* the tutorial repository so that there is a connected copy in *your user account* that you can edit and push changes that won't affect the esa-earthcode-hackathon copy.
 
@@ -27,7 +36,7 @@ You can keep the name, and make sure it is being added to your own personal GitH
 
 ![](img/git-fork-2.png)
 
-## Step 2. Clone the Hackathon Tutorials GitHub repository
+## Step 2. Clone the Git Tutorial GitHub repository
 
 Now we'll *clone* the GitHub repository into our home directory in the JupyterHub, using a git extension.
 Go to your github account, and navigate to the repository that you just created by forking from the esa-earthcode-hackathon repository.
@@ -42,8 +51,8 @@ Then, paste the repository link of the forked repository that you copied from yo
 Then click the blue "CLONE" button.
 It will take a few moments to clone the repository into your Hub.
 
-Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial`.
-For example, the link is `https://github.com/ateucher/eh26-git-tutorial`.
+Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial.git`.
+For example, the link is `https://github.com/ateucher/eh26-git-tutorial.git`.
 Note that it includes your github username in the repo link.
 
 ![](img/git-clone-gui.png)
@@ -64,7 +73,6 @@ git clone https://github.com/YOUR_USERNAME/eh26-git-tutorial.git
 ```
 
 Once the repository is cloned, you will see a new directory in the "File Browser" panel on the left named "eh26-git-tutorial".
-In this directory, you have all hackathon material including the tutorials and this book to follow along during other Tutorials.
 You are all set.
 
 ## Step 3. Tracking changes
@@ -75,7 +83,7 @@ In this step, we will provide an overview of how to use git using the graphical 
 ### Step 3.1. Create a new file
 
 Let's create a new file: In the left panel on your Hub, click on the "directory" icon and then double click on "eh26-git-tutorial" directory.
-Then, create a new file using the text editor in your 2i2c JupyterHub (`File >> New >> Text File`).
+Then, create a new file using the text editor in your JupyterHub (`File >> New >> Text File`).
 Add some text to this file, for example: `A test file`.
 Save this file and rename it to `test.txt`.
 
@@ -110,6 +118,7 @@ Now, click the blue "COMMIT" button to commit this change.
 ::: {.callout-note}
 A short message indicating the type of change to this file is a good practice.
 Optionally, a longer description may be added to the "Description" field.
+:::
 
 ::: {.callout-note}
 Each commit you make is tagged with your email address and stored in the project's git history.
@@ -165,8 +174,9 @@ Choose "repo" under **Select scopes** - this will give permission for this token
 Click "Generate Token" and copy the token to your clipboard.
 If you use a password manager it's a good idea to save it there.
 
-> [!IMPORTANT]
-> If you do not copy your token at this stage, you will need to generate a new token.
+::: {.callout-important}
+If you do not copy your token at this stage, you will need to generate a new token.
+:::
 
 Once you generate the token, copy it and paste in the Hub window that prompted you to enter the "Personal Access Token".
 
@@ -175,8 +185,10 @@ Once you generate the token, copy it and paste in the Hub window that prompted y
 Git will show a message at the bottom right telling that the changes were "Successfully pushed".
 Also, you will see that the "cloud icon with an up arrow" no longer has an orange dot, indicating that there are no more committed changes to push to the remote (github.com).
 
-> Note: You have configured git extension to store your credentials.
-> You will not be prompted for your login/token again!
+::: {.callout-note}
+You have configured git extension to store your credentials.
+You will not be prompted for your login/token again!
+:::
 
 That's all.
 You can use the same workflow (`add > commit > push`) for any other new or modified files!
