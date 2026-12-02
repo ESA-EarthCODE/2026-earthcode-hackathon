@@ -61,7 +61,9 @@ website:
           - href: logistics.qmd
             text: Logistics
           - href: registration.qmd
-            text: Registration            
+            text: Registration
+      - text: "Final Presentations"
+        href: final-presentations.qmd
 
 
 format:
