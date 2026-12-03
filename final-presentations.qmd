@@ -6,4 +6,9 @@ This is the schedule of final presentations by hackathon project teams, to be pr
 
 Each group will have 10 minutes for presentation and 2 minutes for questions.
 
+We will livestream the presentations. Please invite your colleagues to join:  
+Meeting link: <https://esait.webex.com/esait/j.php?MTID=ma729bdab777cad161d1643cf72543efd>  
+Meeting number: 2363 065 9930  
+Password: hESUay382Ps    
+
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSEENHgBc7gZMXDZexCV4EKtl1V7r-WX1q9VSjXc4sxW985u5pt68Mi1tl2B44GOxmCMqw3V0suXgOb/pubhtml?gid=1825610254&amp;single=true&amp;widget=false&amp;headers=false&amp;range=A2:D16&amp;chrome=false" title="Hackathon schedule" style="width: 100%; height: 90vh; border: 0;"></iframe>
