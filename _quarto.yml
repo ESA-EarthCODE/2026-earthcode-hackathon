@@ -64,6 +64,8 @@ website:
             text: Registration
       - text: "Final Presentations"
         href: final-presentations.qmd
+      - text: Projects
+        href: projects/projects.qmd
 
 
 format:
