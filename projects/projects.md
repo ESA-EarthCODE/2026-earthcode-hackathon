@@ -1,1 +1,17 @@
-Table
+# Hackathon Projects
+
+Final project presentations from the ESA EarthCODE Hackathon 2026, December 4, 2026.
+
+| # | Project | Team | Slides | Code | Video |
+|---|---------|------|--------|------|-------|
+| 1 | Handling Uncertainties in Data Cubes | Charly Zimmer, Tabea Rettelbach, Nicolò Caron, Htet Yamin Ko Ko; helpers: Hannah Frick, Samuel Upton, Konstantin Ntokas | [📄 Slides](slides/01_eh26_final_pres_uncertainties.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_proj_cube_uncertainties) | 🎥 |
+| 2 | MedCoast: Large scale drivers of *P. oceanica* habitat change | Antonio Riciniello, Mengjie Zhao, Michele Gambale, Joran De Gang | [📄 Slides](slides/02_Medcoast%20presentation.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/MedCoast) | 🎥 |
+| 3 | EOCoverCube: Estimate forest canopy cover profile using GEDI, Sentinel-1/2 and BIOMASS | Federica Casamento, Na Chen, Geraint Cooksley, Breno Domingos, Xiao Liu; support: Dr. Jake | [📄 Slides](slides/03_EOCoverCube.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_gedi_s12_biomass_forest) | 🎥 |
+| 4 | CADA: Cross-domain Antarctic Data Analysis | Karla Boxall, Frank Donachie, John Palmer, Jacob Connolly, Ross Slater; helpers: Justus Magin, Krasen Samardzhiev | [📄 Slides](slides/04_CADA.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh_26_cada) | 🎥 |
+| 5 | Assessing the Impact of Included Modalities on Carbon Uptake Prediction with TerraMind | Anna von Blohn, Zahra Kharaghani, Kripan K C, Ritwika Mukhopadhyay; support: Dean Summers | [📄 Slides](slides/05_TerraMind_Hackathon-Presentation.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/gfm_carbon_andotherfunthingss) | 🎥 |
+| 6 | OSSLens: Open Source Software Best Practice Checks | James Hinton, Richard Conway, Garin Smith, Clare Willis, Bernard Valentin, Chandra Taposeea-Fisher | [📄 Slides](slides/06_Open%20Source%20Software%20Best%20Practice%20Checks.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26-best-practice-tool) | 🎥 |
+| 7 | MediterraneanCODE: Air-sea interactions during extreme weather events in the Mediterranean Sea | Martin Cornille, Daniele D'armiento, Chiara Vallortigara, Christian Marchese, Julius Pfingsten | [📄 Slides](slides/07_Med-code%20Final%20Project%20Presentation.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_mediterreanean-code) | 🎥 |
+| 8 | Application Package integration in Open Science Catalog | João Campos, Gérald Fenoy, Fabrice Brito, Simone Tripodi | [📄 Slides](slides/08_Application%20Package%20integration%20in%20Open%20Science%20Catalog.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_proj_apkg_osc) | 🎥 |
+| 9 | Terramazon: Amazon and Mediterranean biomass | Chaneil James, Raul de Paula Pires, Gabriele Galli, Sivasankar Arul, Daniel Kinalczyk; helper: Ewelina Dobrowolska | [📄 Slides](slides/09_Terramazon_presentation.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/terramazon) | 🎥 |
+| 10 | Complexity-guided multi-resolution Sentinel-2 data cube | Kalyani Khamgaonkar, Konstantin | [📄 Slides](slides/10_ML%20Ready%20Sentinel-2%20Data%20Cube.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_proj_ML-ready-Sentinel-2-datacube) | 🎥 |
+| 11 | Arctic sea-ice energy budget | Benjamin Mellor, Fabiana Lauro, Leonardo Rezza | [📄 Slides](slides/11_SeaIceBudgetPres_v2.pdf) | [💻 Repo](https://github.com/esa-earthcode-hackathon/eh26_seaiceenergybudget) | 🎥 |
