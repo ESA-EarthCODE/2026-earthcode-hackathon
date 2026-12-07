@@ -2,7 +2,7 @@
 title: Final Project Presentations
 ---
 
-Final project presentations from the ESA EarthCODE Hackathon 2026, December 4, 2026.
+Final project presentations from the ESA EarthCODE Hackathon 2026, December 4, 2026. Links to presentation videos will be added soon!
 
 | # | Project | Team | Slides | Repo | Video |
 |---|---------|------|--------|------|-------|
